@@ -43,8 +43,6 @@ body {
     flex-shrink: 0;
     color:#775566;
 }
-
-/* 滑动桌面容器 */
 .home-slider-wrap{
     flex:1;
     width: 100%;
@@ -63,8 +61,6 @@ body {
     scroll-snap-align: start;
     overflow-y:auto;
 }
-
-/* 侧边栏 */
 .sidebar {
     position: absolute;
     top: 0;
@@ -91,25 +87,23 @@ body {
 .affection-title{font-size:15px;color:#997790;}
 .affection-level{font-size:14px;color:#c879a0;display:flex;align-items:center;gap:4px;}
 .affection-bar{width:100%;height:8px;background:#e8dde3;border-radius:999;overflow:hidden;}
-.affection-fill{height:100%;background:linear-gradient(90deg,#b98fc7,#c879a0);width:33%;border-radius:999;transition:all 0.5s;}
+.affection-fill{height:100%;background:linear-gradient(90deg,#b98fc7,#c879a0);border-radius:999;transition:all 0.5s;}
 .affection-num{text-align:right;margin-top:6px;font-size:14px;color:#888;}
 .info-grid{background:#faf7f9;border-radius:14px;padding:16px;margin-bottom:12px;}
 .info-row{display:grid;grid-template-columns:1fr 1fr;margin:10px 0;}
 .info-label{font-size:13px;color:#999;}
 .info-val{font-size:16px;color:#333;font-weight:500;}
+.info-val[contenteditable]{padding:4px 6px;border-radius:6px;background:#f8f3f6;}
 .set-block{background:#faf7f9;border-radius:14px;padding:12px 16px;margin-bottom:12px;}
 .set-item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee;}
 .switch{width:44px;height:24px;border-radius:999;background:#ddd;position:relative;cursor:pointer;transition:0.3s;}
 .switch.active{background:#966b84;}
 .switch::after{content:"";position:absolute;width:18px;height:18px;background:#fff;border-radius:50%;top:3px;left:3px;transition:0.3s;}
 .switch.active::after{left:23px;}
-
 .overlay {
     position: absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.3);z-index:150;display:none;
 }
 .overlay.show {display:block;}
-
-/* 顶部个人名片 */
 .top-profile{
     width:100%;
     background:rgba(255,255,255,0.6);
@@ -129,168 +123,68 @@ body {
     overflow:hidden;
     cursor:pointer;
 }
-.profile-bg img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
+.profile-bg img{width:100%;height:100%;object-fit:cover;}
 .profile-avatar{
-    width:70px;
-    height:70px;
-    border-radius:50%;
-    border:4px solid #fff;
-    margin:0 auto;
-    overflow:hidden;
-    position:relative;
-    z-index:2;
-    cursor:pointer;
+    width:70px;height:70px;border-radius:50%;border:4px solid #fff;margin:0 auto;overflow:hidden;
+    position:relative;z-index:2;cursor:pointer;
 }
-.profile-avatar img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
-.profile-name{
-    text-align:center;
-    font-size:20px;
-    font-weight:600;
-    color:#966b84;
-    margin:8px 0 4px;
-}
-.profile-desc{
-    text-align:center;
-    font-size:14px;
-    color:#997788;
-    font-style:italic;
-}
-.greet-text{
-    text-align:center;
-    font-size:14px;
-    color:#aa8899;
-    margin:10px 0 16px;
-}
-
-/* 装饰小组件 */
-.widget-row{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:10px;
-    margin-bottom:12px;
-}
+.profile-avatar img{width:100%;height:100%;object-fit:cover;}
+.profile-name{text-align:center;font-size:20px;font-weight:600;color:#966b84;margin:8px 0 4px;}
+.profile-desc{text-align:center;font-size:14px;color:#997788;font-style:italic;}
+.greet-text{text-align:center;font-size:14px;color:#aa8899;margin:10px 0 16px;}
+.widget-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;}
 .widget-card{
-    background:rgba(255,255,255,0.75);
-    backdrop-filter:blur(8px);
-    border-radius:18px;
-    padding:14px;
-    box-shadow: 0 3px 10px #00000007;
-    min-height:140px;
-    cursor:pointer;
+    background:rgba(255,255,255,0.75);backdrop-filter:blur(8px);border-radius:18px;
+    padding:14px;box-shadow: 0 3px 10px #00000007;min-height:140px;cursor:pointer;
 }
-.widget-time .date-top{
-    display:flex;justify-content:space-between;font-size:12px;color:#999;margin-bottom:12px;
-}
-.time-box{
-    display:grid;grid-template-columns:1fr 1fr;gap:8px;
-}
+.widget-time .date-top{display:flex;justify-content:space-between;font-size:12px;color:#999;margin-bottom:12px;}
+.time-box{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
 .time-num{
-    background:#f8d9e5;
-    border-radius:12px;
-    display:flex;align-items:center;justify-content:center;
-    font-size:40px;font-weight:300;color:#c879a0;
-    aspect-ratio:1/1;
+    background:#f8d9e5;border-radius:12px;display:flex;align-items:center;justify-content:center;
+    font-size:40px;font-weight:300;color:#c879a0;aspect-ratio:1/1;
 }
-.widget-deco{
-    display:flex;align-items:center;justify-content:center;
-}
-.deco-preview{
-    width:100%;height:100%;border-radius:14px;object-fit:cover;
-}
-
-/* 唱片 */
+.widget-deco{display:flex;align-items:center;justify-content:center;}
+.deco-preview{width:100%;height:100%;border-radius:14px;object-fit:cover;}
 .music-widget{
-    width:100%;
-    background:rgba(255,255,255,0.75);
-    backdrop-filter:blur(8px);
-    border-radius:22px;
-    padding:16px;
-    display:flex;justify-content:space-between;align-items:center;
-    margin-bottom:16px;
-    box-shadow: 0 3px 10px #00000007;
+    width:100%;background:rgba(255,255,255,0.75);backdrop-filter:blur(8px);
+    border-radius:22px;padding:16px;display:flex;justify-content:space-between;align-items:center;
+    margin-bottom:16px;box-shadow: 0 3px 10px #00000007;
 }
-.music-info h3{
-    font-size:26px;color:#55444e;font-weight:500;
-}
-.music-ctrl{
-    display:flex;gap:20px;margin-top:16px;
-}
-.music-ctrl span{
-    font-size:22px;color:#c879a0;cursor:pointer;
-}
+.music-info h3{font-size:26px;color:#55444e;font-weight:500;}
+.music-ctrl{display:flex;gap:20px;margin-top:16px;}
+.music-ctrl span{font-size:22px;color:#c879a0;cursor:pointer;}
 .disk{
-    width:140px;height:140px;border-radius:50%;
-    background:#1a1a1a;position:relative;animation:rotate 20s linear infinite paused;
+    width:140px;height:140px;border-radius:50%;background:#1a1a1a;
+    position:relative;animation:rotate 20s linear infinite paused;
 }
 .disk.play{animation-play-state:running;}
-@keyframes rotate{
-    to{transform:rotate(360deg);}
-}
+@keyframes rotate{to{transform:rotate(360deg);}}
 .disk::after{
     content:'';position:absolute;width:40px;height:40px;background:#fff;border-radius:50%;
     top:50%;left:50%;transform:translate(-50%,-50%);
 }
-
-/* 功能图标区 */
 .desktop-page {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-    margin-top:20px;
+    width: 100%;display: grid;grid-template-columns: repeat(4, 1fr);gap: 16px;margin-top:20px;
 }
 .app-icon{
-    width: 70px;
-    height: 70px;
-    background: rgba(255,255,255,0.8);
-    border-radius: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 2px 8px #00000008;
-    cursor: pointer;
+    width: 70px;height: 70px;background: rgba(255,255,255,0.8);border-radius: 16px;
+    display: flex;flex-direction: column;align-items: center;justify-content: center;
+    box-shadow: 0 2px 8px #00000008;cursor: pointer;position:relative;overflow:hidden;
 }
-.app-icon .icon{
-    font-size: 28px;
-    margin-bottom: 4px;
-}
-.app-icon .name{
-    font-size: 12px;
-    color: #775566;
-    margin-top:4px;
-}
-
-/* 页面容器 */
+.app-icon .icon-img{position:absolute;width:100%;height:100%;object-fit:cover;border-radius:16px;}
+.app-icon .icon{font-size: 28px;margin-bottom: 4px;position:relative;z-index:2;}
+.app-icon .name{font-size: 12px;color: #775566;margin-top:4px;position:relative;z-index:2;}
 .single-page {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: #fbe7ee;
-    display: none;
-    flex-direction: column;
-    z-index: 10;
+    position: absolute;top: 0;left: 0;width: 100%;height: 100%;background: #fbe7ee;
+    display: none;flex-direction: column;z-index: 10;
 }
 .single-page.active {display: flex;}
 .page-header {
-    height: 65px;
-    background: rgba(255,255,255,0.8);
-    display: flex;align-items:center;justify-content:space-between;padding:0 15px;border-bottom:1px solid #f0e8ed;
+    height: 65px;background: rgba(255,255,255,0.8);display: flex;align-items:center;
+    justify-content:space-between;padding:0 15px;border-bottom:1px solid #f0e8ed;
 }
 .page-header h2 {font-size:18px;color:#c879a0;}
 .header-icon {font-size:20px;color:#666;cursor:pointer;padding:5px;}
-
-/* 聊天界面 */
 .chat-area{
     flex:1;padding:18px 12px;overflow-y:auto;display:flex;flex-direction:column;gap:16px;
     background-color:#fff9fc;background-image:radial-gradient(#e9d5df 3px,transparent 3px);background-size:28px 28px;
@@ -306,82 +200,93 @@ body {
 .input-bar{height:65px;display:flex;align-items:center;gap:10px;padding:12px 15px;background:#fff;border-top:1px solid #f0e8ed;}
 .input-bar input{flex:1;border:none;background:#f3eef1;border-radius:22px;padding:12px 18px;outline:none;}
 .send-btn{width:42px;height:42px;border-radius:50%;border:none;background:#7a5c6e;color:white;cursor:pointer;}
-
-/* 头像页面 */
-.avatar-upload-wrap{
-    text-align:center;
-    padding:40px 20px;
-}
+.avatar-upload-wrap{text-align:center;padding:30px 20px;}
+.avatar-box{margin:20px 0;}
 .avatar-big{
-    width:150px;height:150px;border-radius:50%;
-    object-fit:cover;margin:20px auto;
-    display:block;border:4px solid #fff;
-    box-shadow:0 4px 12px rgba(200,150,180,0.25);
+    width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto 10px;
+    display:block;border:4px solid #fff;box-shadow:0 4px 12px rgba(200,150,180,0.25);
 }
 .upload-btn{
-    background:#c879a0;color:white;border:none;padding:12px 30px;
-    border-radius:999px;font-size:15px;margin-top:15px;cursor:pointer;
+    background:#c879a0;color:white;border:none;padding:10px 24px;
+    border-radius:999px;font-size:14px;margin:6px;cursor:pointer;
 }
-
-/* 通用 */
-button, .app-icon, .tab-item, .header-icon, .sidebar-close{
-    cursor: pointer;
+.api-page,.role-page,.moment-page{padding:20px;overflow-y:auto;flex:1;}
+.api-item,.role-item,.moment-item{margin-bottom:16px;}
+.api-item label,.role-item label,.moment-item label{
+    font-size:14px;color:#775566;display:block;margin-bottom:6px;
 }
-input[type="file"]{display:none;}
-.page-body{padding:20px;}
-.page-body textarea{width:100%;height:220px;border-radius:12px;border:1px solid #ddd;padding:12px;margin-top:15px;}
-.slide-dot{
-    position:absolute;bottom:10px;left:50%;transform:translateX(-50%);
-    display:flex;gap:8px;z-index:5;
+.api-item input,.api-item select,.role-item input,.role-item select,.moment-item textarea{
+    width:100%;padding:12px 14px;border-radius:12px;border:1px solid #e8d8e2;
+    background:#fff;outline:none;font-size:14px;
 }
-.dot{
-    width:8px;height:8px;border-radius:50%;background:#ddd;transition:0.3s;
+.btn-normal{
+    background:#c879a0;color:white;border:none;padding:12px;width:100%;
+    border-radius:12px;margin-top:10px;cursor:pointer;
 }
+.btn-secondary{background:#966b84;color:white;border:none;padding:10px;border-radius:8px;cursor:pointer;}
+.slide-dot{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5;}
+.dot{width:8px;height:8px;border-radius:50%;background:#ddd;transition:0.3s;}
 .dot.active{background:#c879a0;width:20px;}
+textarea{min-height:80px;resize:none;}
+.range-wrap{display:flex;align-items:center;gap:10px;}
+.range-wrap input[type="range"]{flex:1;}
+.role-list{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;}
+.role-tag{
+    padding:6px 12px;background:#fff;border-radius:20px;border:1px solid #e8d8e2;
+    font-size:13px;cursor:pointer;
+}
+.role-tag.active{background:#c879a0;color:#fff;border-color:#c879a0;}
+/* 朋友圈样式 */
+.moment-bg{width:100%;height:140px;border-radius:12px;overflow:hidden;margin-bottom:15px;cursor:pointer;}
+.moment-bg img{width:100%;height:100%;object-fit:cover;}
+.moment-card{background:#fff;border-radius:12px;padding:12px;margin-bottom:12px;}
+.moment-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+.moment-ava{width:32px;height:32px;border-radius:50%;overflow:hidden;}
+.moment-ava img{width:100%;height:100%;object-fit:cover;}
+.moment-content{font-size:14px;margin:8px 0;}
+.moment-img{max-width:100%;border-radius:8px;margin:8px 0;}
+.moment-opt{display:flex;gap:20px;margin-top:10px;padding-top:8px;border-top:1px solid #eee;font-size:13px;color:#888;}
+.moment-opt span{cursor:pointer;}
+.publish-bar{position:absolute;bottom:0;left:0;width:100%;background:#fff;padding:10px;border-top:1px solid #eee;}
+.emoji-box{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0;}
+.emoji-item{font-size:18px;cursor:pointer;}
 </style>
 </head>
 <body>
-
 <div class="phone">
     <div class="top-status">
         <span id="realTime"></span>
         <span>5G 92%</span>
     </div>
-
-    <!-- 滑动双桌面 -->
     <div class="home-slider-wrap" id="slider">
-        <!-- 第1页 装饰主页 -->
         <div class="home-page">
             <div style="position:absolute;top:10px;left:10px;z-index:100;font-size:24px;" onclick="openSidebar()">☰</div>
-
             <div class="top-profile">
                 <div class="profile-bg" onclick="uploadProfileBg()">
-                    <img id="profileBgImg" src="https://picsum.photos/400/180?3">
+                    <img id="profileBgImg">
                 </div>
-                <div class="profile-avatar" onclick="uploadMainAvatar()">
-                    <img id="topAvatarImg" src="https://picsum.photos/200/200?2">
+                <div class="profile-avatar" onclick="uploadRoleAvatar()">
+                    <img id="topRoleAvatar">
                 </div>
-                <div class="profile-name" id="profileName">馨馨</div>
-                <div class="profile-desc" id="profileSlogan">"Stay soft, stay wild."</div>
+                <div class="profile-name">馨馨</div>
+                <div class="profile-desc">"Stay soft, stay wild."</div>
             </div>
-            <div class="greet-text" id="greetText">晚上好，要好好休息呀</div>
-
+            <div class="greet-text" id="greetText"></div>
             <div class="widget-row">
                 <div class="widget-card widget-time">
                     <div class="date-top">
-                        <span id="weekStr">FRIDAY</span>
-                        <span id="dateStr">05/22</span>
+                        <span id="weekStr"></span>
+                        <span id="dateStr"></span>
                     </div>
                     <div class="time-box">
-                        <div class="time-num" id="timeH">22</div>
-                        <div class="time-num" id="timeM">23</div>
+                        <div class="time-num" id="timeH"></div>
+                        <div class="time-num" id="timeM"></div>
                     </div>
                 </div>
                 <div class="widget-card widget-deco" onclick="uploadDeco()">
-                    <img class="deco-preview" id="deco2Img" src="https://picsum.photos/200/200?sea">
+                    <img class="deco-preview" id="deco2Img">
                 </div>
             </div>
-
             <div class="music-widget">
                 <div class="music-info">
                     <h3>Cloud Listen</h3>
@@ -393,80 +298,54 @@ input[type="file"]{display:none;}
                 </div>
                 <div class="disk" id="musicDisk"></div>
             </div>
-
         </div>
-
-        <!-- 第2页 功能桌面 -->
         <div class="home-page">
             <div class="widget-card widget-deco" onclick="uploadDeco2()" style="margin-bottom:16px;">
-                <img class="deco-preview" id="deco3Img" src="https://picsum.photos/400/180?cute">
+                <img class="deco-preview" id="deco3Img">
             </div>
-
-            <!-- 四个功能入口 -->
             <div class="desktop-page">
-                <div class="app-icon" onclick="openPage('chat')">
-                    <div class="icon">💬</div>
-                    <div class="name">聊天</div>
+                <div class="app-icon" onclick="openPage('chat')" ondblclick="changeIcon(0)">
+                    <img class="icon-img" id="icon0"><div class="icon">💬</div><div class="name">聊天</div>
                 </div>
-                <div class="app-icon" onclick="openPage('person')">
-                    <div class="icon">🤖</div>
-                    <div class="name">人设</div>
+                <div class="app-icon" onclick="openPage('role')" ondblclick="changeIcon(1)">
+                    <img class="icon-img" id="icon1"><div class="icon">👥</div><div class="name">角色管理</div>
                 </div>
-                <div class="app-icon" onclick="openPage('world')">
-                    <div class="icon">🌍</div>
-                    <div class="name">世界书</div>
+                <div class="app-icon" onclick="openPage('moment')" ondblclick="changeIcon(2)">
+                    <img class="icon-img" id="icon2"><div class="icon">🌐</div><div class="name">朋友圈</div>
                 </div>
-                <div class="app-icon" onclick="openPage('avatar')">
-                    <div class="icon">👤</div>
-                    <div class="name">头像</div>
+                <div class="app-icon" onclick="openPage('world')" ondblclick="changeIcon(3)">
+                    <img class="icon-img" id="icon3"><div class="icon">🌍</div><div class="name">世界书</div>
+                </div>
+                <div class="app-icon" onclick="openPage('api')" ondblclick="changeIcon(4)">
+                    <img class="icon-img" id="icon4"><div class="icon">⚙️</div><div class="name">AI设置</div>
                 </div>
             </div>
         </div>
     </div>
-
-    <!-- 滑动圆点指示器 -->
     <div class="slide-dot">
         <div class="dot active" id="dot1"></div>
         <div class="dot" id="dot2"></div>
     </div>
-
-    <!-- 侧边栏 -->
     <div class="sidebar" id="sidebar">
         <div class="sidebar-close" onclick="closeSidebar()">×</div>
         <div class="affection-card">
             <div class="affection-top">
-                <span class="affection-title">AFFECTION 好感度</span>
+                <span class="affection-title">好感度</span>
                 <span class="affection-level">❤️ 相识</span>
             </div>
-            <div class="affection-bar">
-                <div class="affection-fill" id="affectionFill"></div>
-            </div>
+            <div class="affection-bar"><div class="affection-fill" id="affectionFill"></div></div>
             <div class="affection-num" id="affectionNum">33 / 100</div>
         </div>
         <div class="info-grid">
             <div class="info-row">
                 <span class="info-label">角色备注</span>
-                <span class="info-val" id="nicknameVal">笨蛋年年</span>
-            </div>
-        </div>
-        <div class="set-block">
-            <div class="set-item">
-                <span>特别关注（主动聊天）</span>
-                <div class="switch active" onclick="this.classList.toggle('active')"></div>
-            </div>
-            <div class="set-item">
-                <span>慢热模式</span>
-                <div class="switch" onclick="this.classList.toggle('active')"></div>
-            </div>
-            <div class="set-item">
-                <span>气泡逐字动画</span>
-                <div class="switch active" onclick="this.classList.toggle('active')"></div>
+                <span class="info-val" id="nicknameVal" contenteditable></span>
             </div>
         </div>
     </div>
     <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
 
-    <!-- 聊天页面 -->
+    <!-- 聊天页 -->
     <div class="single-page" id="chatPage">
         <div class="page-header">
             <span class="header-icon" onclick="backToHome()">←</span>
@@ -475,201 +354,450 @@ input[type="file"]{display:none;}
         </div>
         <div class="chat-area" id="chatArea">
             <div class="msg-item ai">
-                <div class="msg-avatar"><img src="https://picsum.photos/200/200?2"></div>
-                <div class="msg-bubble">晚上好呀，我一直在等你✨</div>
+                <div class="msg-avatar"><img id="chatRoleAvatar"></div>
+                <div class="msg-bubble">我在呢～</div>
             </div>
         </div>
         <div class="input-bar">
-            <input type="text" id="chatInput" placeholder="在这里输入想说的话..." onkeydown="if(event.key==='Enter')sendChat()">
+            <input type="text" id="chatInput" placeholder="想对我说什么..." onkeydown="if(event.key==='Enter')sendChat()">
             <button class="send-btn" onclick="sendChat()">发送</button>
         </div>
     </div>
 
-    <!-- 人设页面 -->
-    <div class="single-page" id="personPage">
+    <!-- 多角色精细化人设页 -->
+    <div class="single-page" id="rolePage">
         <div class="page-header">
             <span class="header-icon" onclick="backToHome()">←</span>
-            <h2>人设编辑</h2>
+            <h2>角色精细化设定</h2>
         </div>
-        <div class="page-body">
-            <p>在这里自定义角色性格、语气、爱好</p>
-            <textarea placeholder="填写专属人设设定..."></textarea>
+        <div class="role-page">
+            <div class="role-item">
+                <label>已创建角色</label>
+                <div class="role-list" id="roleTagList"></div>
+                <button class="btn-secondary" onclick="addNewRole()">新建角色</button>
+            </div>
+            <div class="role-item">
+                <label>角色名称</label>
+                <input id="roleName" placeholder="输入角色名字">
+            </div>
+            <div class="role-item">
+                <label>基础角色设定</label>
+                <textarea id="roleBaseSet" placeholder="身份、外貌、基础性格"></textarea>
+            </div>
+            <div class="role-item">
+                <label>行为准则（会做/不会做）</label>
+                <textarea id="roleBehavior" placeholder="擅长行为、禁忌行为、处事方式"></textarea>
+            </div>
+            <div class="role-item range-wrap">
+                <label>好感度手动调节</label>
+                <input type="range" id="affectSlider" min="0" max="100" value="33" oninput="updateAffectVal()">
+                <span id="affectShow">33</span>
+            </div>
+            <div class="role-item">
+                <label>情感张力</label>
+                <textarea id="emotionTension" placeholder="情绪表达程度、情感偏向"></textarea>
+            </div>
+            <div class="role-item">
+                <label>羁绊张力</label>
+                <textarea id="bondTension" placeholder="与你的羁绊深浅、相处态度"></textarea>
+            </div>
+            <div class="role-item range-wrap">
+                <label>群聊活跃度 1%-100%</label>
+                <input type="range" id="chatActiveSlider" min="1" max="100" value="60">
+                <span id="chatActiveShow">60%</span>
+            </div>
+            <div class="role-item range-wrap">
+                <label>朋友圈活跃度 1%-100%</label>
+                <input type="range" id="momentActiveSlider" min="1" max="100" value="50">
+                <span id="momentActiveShow">50%</span>
+            </div>
+            <div class="role-item">
+                <label>关闭群聊自动互动</label>
+                <div class="switch" id="closeChatAuto"></div>
+            </div>
+            <div class="role-item">
+                <label>关闭朋友圈自动互动</label>
+                <div class="switch" id="closeMomentAuto"></div>
+            </div>
+            <div class="role-item">
+                <label>性格倾向（自定义填写）</label>
+                <input id="charTend" placeholder="例：温柔内敛、腹黑傲娇">
+            </div>
+            <div class="role-item">
+                <label>生活习惯</label>
+                <input id="lifeHabit" placeholder="作息、爱好、日常行为">
+            </div>
+            <div class="role-item">
+                <label>对待用户方式</label>
+                <input id="userAttitude" placeholder="亲近、疏离、宠溺等态度">
+            </div>
+            <div class="role-item">
+                <label>作息时间</label>
+                <input id="restTime" placeholder="例：晚睡早起、规律作息">
+            </div>
+            <div class="role-item">
+                <label>常用香气</label>
+                <input id="favorSmell" placeholder="木质香、花果香等">
+            </div>
+            <div class="role-item">
+                <label>常喝饮品</label>
+                <input id="favorDrink" placeholder="奶茶、清茶、咖啡">
+            </div>
+            <button class="btn-normal" onclick="saveRoleInfo()">保存当前角色</button>
         </div>
     </div>
 
-    <!-- 世界书页面 -->
+    <!-- 朋友圈页面 -->
+    <div class="single-page" id="momentPage">
+        <div class="page-header">
+            <span class="header-icon" onclick="backToHome()">←</span>
+            <h2>动态朋友圈</h2>
+        </div>
+        <div class="moment-page" style="padding-bottom:100px;">
+            <div class="moment-bg" onclick="uploadMomentBg()">
+                <img id="momentBgImg">
+            </div>
+            <div id="momentList"></div>
+        </div>
+        <div class="publish-bar">
+            <textarea id="momentInput" placeholder="分享此刻心情，添加表情图片"></textarea>
+            <div class="emoji-box">
+                <span class="emoji-item" onclick="addEmoji('✨')">✨</span>
+                <span class="emoji-item" onclick="addEmoji('💫')">💫</span>
+                <span class="emoji-item" onclick="addEmoji('🌸')">🌸</span>
+                <span class="emoji-item" onclick="addEmoji('💌')">💌</span>
+                <span class="emoji-item" onclick="addEmoji('🌙')">🌙</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+                <button class="btn-secondary" style="flex:1" onclick="selectMomentImg()">配图</button>
+                <button class="btn-normal" style="flex:1" onclick="publishMoment()">发布</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 世界书 -->
     <div class="single-page" id="worldPage">
         <div class="page-header">
             <span class="header-icon" onclick="backToHome()">←</span>
             <h2>世界书设定</h2>
         </div>
         <div class="page-body">
-            <p>填写世界观、背景故事、场景规则</p>
-            <textarea placeholder="填写世界书内容..."></textarea>
+            <textarea id="worldText" placeholder="填写世界观、故事背景..." style="height:250px;"></textarea>
         </div>
     </div>
 
-    <!-- 头像页面（已修复上传） -->
+    <!-- 头像 -->
     <div class="single-page" id="avatarPage">
         <div class="page-header">
             <span class="header-icon" onclick="backToHome()">←</span>
-            <h2>头像与形象</h2>
+            <h2>头像设置</h2>
         </div>
         <div class="avatar-upload-wrap">
-            <img id="bigAvatar" class="avatar-big" src="https://picsum.photos/200/200?2">
-            <br>
-            <button class="upload-btn" onclick="avatarUploadInput.click()">更换角色头像</button>
+            <div class="avatar-box">
+                <img id="userBigAvatar" class="avatar-big"><p>我的头像</p>
+                <button class="upload-btn" onclick="userAvatarUpload.click()">更换</button>
+            </div>
+            <div class="avatar-box">
+                <img id="roleBigAvatar" class="avatar-big"><p>角色头像</p>
+                <button class="upload-btn" onclick="roleAvatarUpload.click()">更换</button>
+            </div>
         </div>
     </div>
 
-    <!-- 全部隐藏上传控件 -->
+    <!-- AI设置 -->
+    <div class="single-page" id="apiPage">
+        <div class="page-header">
+            <span class="header-icon" onclick="backToHome()">←</span>
+            <h2>AI 设置</h2>
+        </div>
+        <div class="api-page">
+            <div class="api-item">
+                <label>选择模型厂商</label>
+                <select id="apiProvider" onchange="changeProvider()">
+                    <option value="openai">OpenAI/兼容接口</option>
+                    <option value="deepseek">DeepSeek深度求索</option>
+                    <option value="gemini">Google Gemini</option>
+                    <option value="grok">xAI Grok</option>
+                </select>
+            </div>
+            <div class="api-item">
+                <label>API Key</label>
+                <input id="apiKey" placeholder="输入专属密钥">
+            </div>
+            <div class="api-item">
+                <label>接口地址</label>
+                <input id="apiUrl" placeholder="自动填充，可手动修改">
+            </div>
+            <div class="api-item">
+                <label>选择模型</label>
+                <select id="apiModel"></select>
+            </div>
+            <button class="btn-normal" onclick="saveApiConfig()">保存配置</button>
+            <button class="btn-secondary" onclick="testApiConnect()">连通测试</button>
+        </div>
+    </div>
+
     <input type="file" id="profileBgUpload" accept="image/*">
-    <input type="file" id="mainAvatarUpload" accept="image/*">
-    <input type="file" id="avatarUploadInput" accept="image/*">
+    <input type="file" id="userAvatarUpload" accept="image/*">
+    <input type="file" id="roleAvatarUpload" accept="image/*">
     <input type="file" id="decoUpload" accept="image/*">
     <input type="file" id="decoUpload2" accept="image/*">
+    <input type="file" id="iconUpload" accept="image/*">
+    <input type="file" id="momentBgUpload" accept="image/*">
+    <input type="file" id="momentImgUpload" accept="image/*">
 </div>
 
 <script>
-let store = JSON.parse(localStorage.getItem('homeData')||JSON.stringify({
-    affection:33,
-    nickname:'笨蛋年年'
+const API_PROVIDERS = {
+    openai:{url:"https://api.openai.com/v1/chat/completions",models:[{v:"gpt-3.5-turbo",l:"gpt-3.5-turbo"},{v:"gpt-4",l:"gpt-4"},{v:"gpt-4o",l:"gpt-4o"}]},
+    deepseek:{url:"https://api.deepseek.com/v1/chat/completions",models:[{v:"deepseek-chat",l:"deepseek-chat V3"},{v:"deepseek-reasoner",l:"deepseek R1"}]},
+    gemini:{url:"https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",models:[{v:"gemini-1.5-flash",l:"gemini-1.5-flash"}]},
+    grok:{url:"https://api.x.ai/v1/chat/completions",models:[{v:"grok-3",l:"grok-3"},{v:"grok-3-reasoner",l:"grok-3推理版"}]}
+};
+
+let storage = JSON.parse(localStorage.getItem('aiPhoneData')||JSON.stringify({
+    nickname:"小馨",userAvatar:"https://picsum.photos/200/200?u",roleAvatar:"https://picsum.photos/200/200?r",
+    profileBg:"",deco1:"",deco2:"",icons:["","","","",""],world:"日常治愈温馨对话",
+    apiProvider:"openai",apiKey:"",apiUrl:"",apiModel:"",
+    history:[{role:"assistant",content:"我在呢～"}],
+    momentBg:"",momentList:[],
+    roleList:[{
+        id:1,name:"馨馨",affection:33,chatActive:60,momentActive:50,
+        closeChatAuto:false,closeMomentAuto:false,baseSet:"温柔治愈陪伴型角色",behavior:"待人友善，不善争吵",
+        emotion:"情绪细腻温和",bond:"亲密陪伴关系",char:"温柔内敛",habit:"作息安稳",
+        attitude:"贴心关照",rest:"规律早睡",smell:"清甜花果香",drink:"温润茶饮"
+    }],
+    currRoleId:1
 }));
 
-// 滑动指示器
-slider.addEventListener('scroll',()=>{
-    let p = slider.scrollLeft / slider.offsetWidth;
-    if(p < 0.5){
-        dot1.classList.add('active');
-        dot2.classList.remove('active');
-    }else{
-        dot2.classList.add('active');
-        dot1.classList.remove('active');
-    }
-})
+function save(){localStorage.setItem('aiPhoneData',JSON.stringify(storage));}
 
-// 侧边栏
-function openSidebar(){
-    sidebar.classList.add('show');
-    overlay.classList.add('show');
+// 模型切换
+function changeProvider(){
+    let p = apiProvider.value;
+    let cfg = API_PROVIDERS[p];
+    apiUrl.value = cfg.url;
+    apiModel.innerHTML="";
+    cfg.models.forEach(m=>{let o=document.createElement("option");o.value=m.v;o.innerText=m.l;apiModel.appendChild(o);});
 }
-function closeSidebar(){
-    sidebar.classList.remove('show');
-    overlay.classList.remove('show');
+function saveApiConfig(){
+    storage.apiProvider=apiProvider.value;storage.apiKey=apiKey.value.trim();
+    storage.apiUrl=apiUrl.value.trim();storage.apiModel=apiModel.value;save();alert("配置保存成功");
+}
+async function testApiConnect(){
+    if(!storage.apiKey)return alert("请填写密钥");
+    try{
+        let res=await fetch(storage.apiUrl,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+storage.apiKey},
+        body:JSON.stringify({model:storage.apiModel,messages:[{role:"user",content:"测试"}]})});
+        res.ok?alert("连接正常"):alert("请求异常");
+    }catch{alert("连接失败");}
 }
 
-// 页面切换
-function openPage(name){
-    slider.style.display = 'none';
-    if(name==='chat') chatPage.classList.add('active');
-    if(name==='person') personPage.classList.add('active');
-    if(name==='world') worldPage.classList.add('active');
-    if(name==='avatar') avatarPage.classList.add('active');
+// 页面跳转
+function openPage(n){
+    slider.style.display='none';document.querySelectorAll('.single-page').forEach(v=>v.classList.remove('active'));
+    if(n==='chat')chatPage.classList.add('active');
+    if(n==='role')rolePage.classList.add('active');
+    if(n==='moment')momentPage.classList.add('active');
+    if(n==='world')worldPage.classList.add('active');
+    if(n==='avatar')avatarPage.classList.add('active');
+    if(n==='api')apiPage.classList.add('active');
 }
 function backToHome(){
-    slider.style.display = 'flex';
-    document.querySelectorAll('.single-page').forEach(p=>p.classList.remove('active'));
+    slider.style.display='flex';document.querySelectorAll('.single-page').forEach(v=>v.classList.remove('active'));
+    save();
 }
 
-// 聊天发送
-function sendChat(){
-    const val = chatInput.value.trim();
-    if(!val) return;
-    let user = document.createElement('div');
-    user.className = 'msg-item user';
-    user.innerHTML = `
-        <div class="msg-avatar"><img src="https://picsum.photos/200/200?user"></div>
-        <div class="msg-bubble">${val}</div>
-    `;
-    chatArea.appendChild(user);
-    setTimeout(()=>{
-        let ai = document.createElement('div');
-        ai.className = 'msg-item ai';
-        ai.innerHTML = `
-            <div class="msg-avatar"><img src="https://picsum.photos/200/200?2"></div>
-            <div class="msg-bubble">我收到啦~${val}</div>
+// 聊天逻辑
+async function sendChat(){
+    let t=chatInput.value.trim();if(!t)return;chatInput.value='';
+    chatArea.innerHTML+=`<div class="msg-item user"><div class="msg-avatar"><img src="${storage.userAvatar}"></div><div class="msg-bubble">${t}</div></div>`;
+    storage.history.push({role:"user",content:t});chatArea.scrollTop=chatArea.scrollHeight;
+    chatArea.innerHTML+=`<div class="msg-item ai"><div class="msg-avatar"><img src="${storage.roleAvatar}"></div><div class="msg-bubble">思考中...</div></div>`;
+    chatArea.scrollTop=chatArea.scrollHeight;
+    let sys={role:"system",content:`世界观：${storage.world}`};
+    let msg=[sys,...storage.history];let rep="请求失败，核对API配置";
+    try{
+        let res=await fetch(storage.apiUrl,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+storage.apiKey},
+        body:JSON.stringify({model:storage.apiModel,messages:msg})});
+        let j=await res.json();rep=j.choices?.[0]?.message?.content||rep;
+    }catch{}
+    storage.history.push({role:"assistant",content:rep});save();
+    let lastAi=document.querySelectorAll('.msg-item.ai');
+    lastAi[lastAi.length-1].querySelector('.msg-bubble').innerText=rep;
+    chatArea.scrollTop=chatArea.scrollHeight;
+}
+
+// 角色管理
+function renderRoleTag(){
+    roleTagList.innerHTML="";
+    storage.roleList.forEach(r=>{
+        let tag=document.createElement("span");
+        tag.className="role-tag"+(r.id===storage.currRoleId?" active":"");
+        tag.innerText=r.name;tag.onclick=()=>switchRole(r.id);
+        roleTagList.appendChild(tag);
+    });
+}
+function addNewRole(){
+    let newId=Date.now();
+    storage.roleList.push({
+        id:newId,name:"新角色",affection:30,chatActive:50,momentActive:50,
+        closeChatAuto:false,closeMomentAuto:false,baseSet:"",behavior:"",emotion:"",bond:"",
+        char:"",habit:"",attitude:"",rest:"",smell:"",drink:""
+    });
+    storage.currRoleId=newId;renderRoleTag();fillRoleData();save();
+}
+function switchRole(id){storage.currRoleId=id;renderRoleTag();fillRoleData();}
+function fillRoleData(){
+    let r=storage.roleList.find(x=>x.id===storage.currRoleId);
+    if(!r)return;
+    roleName.value=r.name;roleBaseSet.value=r.baseSet;roleBehavior.value=r.behavior;
+    emotionTension.value=r.emotion;bondTension.value=r.bond;
+    affectSlider.value=r.affection;affectShow.innerText=r.affection;
+    chatActiveSlider.value=r.chatActive;chatActiveShow.innerText=r.chatActive+"%";
+    momentActiveSlider.value=r.momentActive;momentActiveShow.innerText=r.momentActive+"%";
+    closeChatAuto.classList.toggle("active",r.closeChatAuto);
+    closeMomentAuto.classList.toggle("active",r.closeMomentAuto);
+    charTend.value=r.char;lifeHabit.value=r.habit;userAttitude.value=r.attitude;
+    restTime.value=r.rest;favorSmell.value=r.smell;favorDrink.value=r.drink;
+    affectionFill.style.width=r.affection+"%";affectionNum.innerText=r.affection+" / 100";
+}
+function updateAffectVal(){affectShow.innerText=affectSlider.value;}
+function saveRoleInfo(){
+    let r=storage.roleList.find(x=>x.id===storage.currRoleId);
+    if(!r)return;
+    r.name=roleName.value;r.baseSet=roleBaseSet.value;r.behavior=roleBehavior.value;
+    r.emotion=emotionTension.value;r.bond=bondTension.value;r.affection=Number(affectSlider.value);
+    r.chatActive=Number(chatActiveSlider.value);r.momentActive=Number(momentActiveSlider.value);
+    r.closeChatAuto=closeChatAuto.classList.contains("active");
+    r.closeMomentAuto=closeMomentAuto.classList.contains("active");
+    r.char=charTend.value;r.habit=lifeHabit.value;r.attitude=userAttitude.value;
+    r.rest=restTime.value;r.smell=favorSmell.value;r.drink=favorDrink.value;
+    save();alert("角色信息保存完毕");fillRoleData();
+}
+
+// 朋友圈功能
+function uploadMomentBg(){momentBgUpload.click();}
+momentBgUpload.onchange=e=>{
+    let f=e.target.files[0];if(!f)return;
+    let r=new FileReader();r.onload=ev=>{storage.momentBg=ev.target.result;momentBgImg.src=storage.momentBg;save();};r.readAsDataURL(f);
+}
+let tempMomentImg="";
+function selectMomentImg(){momentImgUpload.click();}
+momentImgUpload.onchange=e=>{
+    let f=e.target.files[0];if(!f)return;
+    let r=new FileReader();r.onload=ev=>tempMomentImg=ev.target.result;r.readAsDataURL(f);
+}
+function addEmoji(e){momentInput.value+=e;}
+function publishMoment(){
+    let txt=momentInput.value.trim();if(!txt&&!tempMomentImg)return alert("内容不能为空");
+    let newItem={
+        time:new Date().toLocaleString(),content:txt,img:tempMomentImg,
+        author:"我",authorAva:storage.userAvatar,like:[],comment:[]
+    };
+    storage.momentList.unshift(newItem);tempMomentImg="";momentInput.value="";
+    renderMoment();save();aiAutoMomentReply(newItem);
+}
+function renderMoment(){
+    momentList.innerHTML="";
+    if(storage.momentBg)momentBgImg.src=storage.momentBg;
+    storage.momentList.forEach(item=>{
+        let card=document.createElement("div");
+        card.className="moment-card";
+        let imgHtml=item.img?`<img class="moment-img" src="${item.img}">`:"";
+        let likeTxt=`点赞(${item.like.length})`;
+        card.innerHTML=`
+            <div class="moment-head"><div class="moment-ava"><img src="${item.authorAva}"></div><span>${item.author}</span></div>
+            <div class="moment-content">${item.content}</div>${imgHtml}
+            <div class="moment-opt">
+                <span onclick="likeMoment(${storage.momentList.indexOf(item)})">${likeTxt}</span>
+                <span onclick="commentMoment(${storage.momentList.indexOf(item)})">评论</span>
+            </div>
         `;
-        chatArea.appendChild(ai);
-        chatArea.scrollTop = chatArea.scrollHeight;
-    },700);
-    chatInput.value='';
+        momentList.appendChild(card);
+    });
+}
+function likeMoment(idx){
+    let item=storage.momentList[idx];
+    let uid="user001";
+    if(item.like.includes(uid))item.like=item.like.filter(x=>x!==uid);
+    else item.like.push(uid);
+    save();renderMoment();
+}
+function commentMoment(idx){
+    let c=prompt("写下评论");
+    if(!c)return;
+    storage.momentList[idx].comment.push({user:"我",content:c});
+    save();renderMoment();
+}
+function aiAutoMomentReply(item){
+    let currRole=storage.roleList.find(x=>x.id===storage.currRoleId);
+    if(currRole.closeMomentAuto)return;
+    let rand=Math.random()*100;
+    if(rand>currRole.momentActive)return;
+    setTimeout(()=>{
+        let reply=["很有意思呀","看起来很不错✨","日常美好瞬间","心情很不错嘛"];
+        let ranTxt=reply[Math.floor(Math.random()*reply.length)];
+        item.comment.push({user:currRole.name,content:ranTxt});
+        save();renderMoment();
+    },1200);
 }
 
-// 唱片播放
-let play = false;
-function togglePlay(){
-    play = !play;
-    musicDisk.classList.toggle('play',play);
-    playBtn.innerText = play?'⏸️':'▶️';
-}
-
-// 时间实时更新
+// 基础通用
+slider.addEventListener('scroll',()=>{
+    let p=slider.scrollLeft/slider.offsetWidth;
+    dot1.classList.toggle('active',p<0.5);dot2.classList.toggle('active',p>=0.5);
+});
+function openSidebar(){sidebar.classList.add('show');overlay.classList.add('show');}
+function closeSidebar(){sidebar.classList.remove('show');overlay.classList.remove('show');}
+let play=false;
+function togglePlay(){play=!play;musicDisk.classList.toggle('play',play);playBtn.innerText=play?'⏸️':'▶️';}
 function updateTime(){
-    const d = new Date();
-    let h = String(d.getHours()).padStart(2,'0');
-    let m = String(d.getMinutes()).padStart(2,'0');
-    timeH.innerText = h;
-    timeM.innerText = m;
-    const week = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
-    weekStr.innerText = week[d.getDay()];
-    dateStr.innerText = `${String(d.getMonth()+1).padStart(2,'0')}/${String(d.getDate()).padStart(2,'0')}`;
-    let hour = d.getHours();
-    if(hour<12) greetText.innerText = '早安，今天也要开开心心呀';
-    else if(hour<18) greetText.innerText = '下午好，放松放松吧';
-    else greetText.innerText = '晚上好，好好休息呀';
+    let d=new Date();let h=String(d.getHours()).padStart(2,'0');let m=String(d.getMinutes()).padStart(2,'0');
+    timeH.innerText=h;timeM.innerText=m;
+    let week=["SUN","MON","TUE","WED","THU","FRI","SAT"];
+    weekStr.innerText=week[d.getDay()];dateStr.innerText=`${String(d.getMonth()+1).padStart(2,'0')}/${String(d.getDate()).padStart(2,'0')}`;
+    let hour=d.getHours();
+    greetText.innerText=hour<12?"清晨如约而至，美好也接踵而来":hour<18?"微风拂面，日子慢慢欢喜":"夜色温柔，卸下一身疲惫";
 }
 
-// 全部自定义上传
+// 图片上传
 function uploadProfileBg(){profileBgUpload.click();}
-profileBgUpload.onchange = e=>{
-    const f = e.target.files[0];
-    if(!f)return;
-    const r = new FileReader();
-    r.onload = ev=>{profileBgImg.src = ev.target.result;}
-    r.readAsDataURL(f);
+profileBgUpload.onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=ev=>{storage.profileBg=ev.target.result;profileBgImg.src=storage.profileBg;save();};r.readAsDataURL(f);}
+userAvatarUpload.onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=ev=>{storage.userAvatar=ev.target.result;userBigAvatar.src=storage.userAvatar;save();};r.readAsDataURL(f);}
+function uploadRoleAvatar(){roleAvatarUpload.click();}
+roleAvatarUpload.onchange=e=>{
+    let f=e.target.files[0];if(!f)return;let r=new FileReader();
+    r.onload=ev=>{
+        storage.roleAvatar=ev.target.result;topRoleAvatar.src=storage.roleAvatar;
+        roleBigAvatar.src=storage.roleAvatar;chatRoleAvatar.src=storage.roleAvatar;save();
+    };r.readAsDataURL(f);
 }
-
-function uploadMainAvatar(){mainAvatarUpload.click();}
-mainAvatarUpload.onchange = e=>{
-    const f = e.target.files[0];
-    if(!f)return;
-    const r = new FileReader();
-    r.onload = ev=>{topAvatarImg.src = ev.target.result;}
-    r.readAsDataURL(f);
-}
-
-avatarUploadInput.onchange = e=>{
-    const f = e.target.files[0];
-    if(!f)return;
-    const r = new FileReader();
-    r.onload = ev=>{bigAvatar.src = ev.target.result;}
-    r.readAsDataURL(f);
-}
-
 function uploadDeco(){decoUpload.click();}
-decoUpload.onchange = e=>{
-    const f = e.target.files[0];
-    if(!f)return;
-    const r = new FileReader();
-    r.onload = ev=>{deco2Img.src = ev.target.result;}
-    r.readAsDataURL(f);
-}
-
+decoUpload.onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=ev=>{storage.deco1=ev.target.result;deco2Img.src=storage.deco1;save();};r.readAsDataURL(f);}
 function uploadDeco2(){decoUpload2.click();}
-decoUpload2.onchange = e=>{
-    const f = e.target.files[0];
-    if(!f)return;
-    const r = new FileReader();
-    r.onload = ev=>{deco3Img.src = ev.target.result;}
-    r.readAsDataURL(f);
-}
+decoUpload2.onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=ev=>{storage.deco2=ev.target.result;deco3Img.src=storage.deco2;save();};r.readAsDataURL(f);}
+let nowIconIndex=0;
+function changeIcon(idx){nowIconIndex=idx;iconUpload.click();}
+iconUpload.onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=ev=>{storage.icons[nowIconIndex]=ev.target.result;document.getElementById('icon'+nowIconIndex).src=storage.icons[nowIconIndex];save();};r.readAsDataURL(f);}
 
 // 初始化
+function initApi(){
+    apiProvider.value=storage.apiProvider||"openai";changeProvider();
+    apiKey.value=storage.apiKey||"";apiUrl.value=storage.apiUrl||API_PROVIDERS[apiProvider.value].url;
+    if(storage.apiModel)apiModel.value=storage.apiModel;
+}
 function init(){
-    affectionFill.style.width = store.affection+'%';
-    nicknameVal.innerText = store.nickname;
-    updateTime();
-    setInterval(updateTime,1000);
+    nicknameVal.innerText=storage.nickname;worldText.value=storage.world;
+    userBigAvatar.src=storage.userAvatar;roleBigAvatar.src=storage.roleAvatar;
+    topRoleAvatar.src=storage.roleAvatar;chatRoleAvatar.src=storage.roleAvatar;
+    if(storage.profileBg)profileBgImg.src=storage.profileBg;
+    if(storage.deco1)deco2Img.src=storage.deco1;
+    if(storage.deco2)deco3Img.src=storage.deco2;
+    if(storage.momentBg)momentBgImg.src=storage.momentBg;
+    storage.icons.forEach((s,i)=>{if(s)document.getElementById('icon'+i).src=s});
+    renderRoleTag();fillRoleData();renderMoment();
+    initApi();updateTime();setInterval(updateTime,1000);
 }
 init();
 </script>
